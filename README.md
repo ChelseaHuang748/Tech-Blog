@@ -1,14 +1,8 @@
 # Personal Blogging System
 
 ## Introduction
-The members of Group 2 Final Project include:
-- Ryan Wu
-- Xinran Wang
-- Chaohao Huang
-- Derek Liu
-- Sharon Selvin
 
-We created a thorough mechanism for individual blogging. This project has been carefully planned and created to offer blogging enthusiasts a reliable and approachable platform. Numerous features are available, such as user account administration, blog creation and management, comment capabilities, notifications, and an analytics dashboard.
+I created a thorough mechanism for individual blogging. This project has been carefully planned and created to offer blogging enthusiasts a reliable and approachable platform. Numerous features are available, such as user account administration, blog creation and management, comment capabilities, notifications, and an analytics dashboard.
 
 ## Functionality User Accounts
 
