@@ -10,7 +10,7 @@ const session = require('express-session');
 
 // Setup our database
 app.use(session({
-    secret: 'your-secret-key',
+    secret: process.env.SESSION_SECRET || 'local-dev-only',
     resave: false,
     saveUninitialized: false
 }));
